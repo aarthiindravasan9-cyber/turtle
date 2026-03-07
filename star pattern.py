@@ -1,0 +1,13 @@
+import turtle
+t= turtle.Turtle ()
+t. fd (300)
+t. lt (144)
+t.forward (300)
+t. lt (144)
+t. fd (300)
+t. lt (144)
+t. fd (300)
+t. lt (144)
+t. fd (300)
+t. lt (144)
+turtle. mainloop ()

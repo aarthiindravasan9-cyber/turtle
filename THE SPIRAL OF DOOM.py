@@ -1,0 +1,11 @@
+import turtle
+t = turtle.Turtle()
+t.circle(130, 180)
+t.circle(140, 180)
+t.circle(150, 180)
+t.circle(160, 180)
+t.circle(170, 180)
+t.circle(180, 180)
+t.circle(190, 180)
+t.circle(200, 180)
+turtle.mainloop()
